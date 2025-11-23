@@ -1,0 +1,12 @@
+{
+	"manifest_version": 3,
+	"name": "Clear Tab Cache",
+	"description": "Click to wipe cache for the current tab and hard-reload it.",
+	"version": "1.0",
+	"background": { "service_worker": "background.js" },
+	"action": {
+		"default_title": "Clear cache & reload tab",
+		"default_icon": "icon.png"
+	},
+	"permissions": ["tabs", "browsingData"]
+}
